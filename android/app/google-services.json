@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413919255760",
+    "project_id": "trekiyo-be437",
+    "storage_bucket": "trekiyo-be437.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413919255760:android:9242e6fff5b23a79f592d5",
+        "android_client_info": {
+          "package_name": "com.example.teckiyo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKS0rVSETh1PHAKSKwMgmD00A3OBgbtYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
